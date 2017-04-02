@@ -33,4 +33,4 @@ git status
 * add, commit, and push your changes to your central repo
 
 ## 5. Markdown
-* deck out your repo's `README.md` file with [markdown](https://docs.gitlab.com/ee/user/markdown.html)
+* deck out your repo's `README.md` file with [markdown](https://guides.github.com/features/mastering-markdown/)
