@@ -1,5 +1,29 @@
 ## Personal repo
 * create a repo called **firstname-lastname** in our GitHub organization
+
+## Clone
+
+Make a directory for all your repos
+
+```
+mkdir -p ~/code/repos
+```
+
+clone
+
+```
+cd ~/code/repos
+git clone <url-to-your-repo>
+```
+
+check status
+
+```
+cd firstname-lastname
+git status
+```
+
+## `.gitignore`
 * add a `.gitignore` file in the root of your **firstname-lastname** repo
   * I would recommend copying the `.gitignore` from the **training** repo
 
