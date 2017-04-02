@@ -1,5 +1,5 @@
 ## Week 1
-* [create personal repo](../todo-personal-repo)
+* [create personal repo](https://github.com/seed-0317/training/wiki/todo-personal-repo)
 * [java1 lab](https://github.com/seed-0317/training/tree/master/java/todo/java1)
 * [java2 lab](https://github.com/seed-0317/training/tree/master/java/todo/java2)
-* [bank application](../todo-bank)
+* [bank application](https://github.com/seed-0317/training/wiki/todo-bank)
