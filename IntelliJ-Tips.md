@@ -1,0 +1,18 @@
+Useful tips for IntelliJ
+
+### [all IntelliJ Shortcuts](https://resources.jetbrains.com/storage/products/intellij-idea/docs/IntelliJIDEA_ReferenceCard.pdf)
+
+### Mac keyboard symbols
+* Command ⌘
+* Shift ⇧
+* Option ⌥
+* Control ⌃
+* Caps Lock ⇪
+* Fn
+
+### Shortcuts
+
+Describe method parameters `⌘ P`
+
+Show intention actions and quick-fixes `Option Enter`
+
