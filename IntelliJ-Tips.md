@@ -18,5 +18,5 @@ Show intention actions and quick-fixes `Option Enter`
 
 *(In Java file)* Generate code `⌘ N`
 
-Run `⌃ ⌥ R`
+Run `Control Option R`
 
