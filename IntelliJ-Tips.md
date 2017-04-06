@@ -24,5 +24,7 @@ Run `Control Option R`
 Step over `F8`  
 Step into `F7`  
 Step out `Shift F8`  
+Resume `Option Command R`  
+Evaluate Expression `Option F8`  
 
 
