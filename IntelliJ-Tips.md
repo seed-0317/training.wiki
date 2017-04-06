@@ -20,3 +20,9 @@ Show intention actions and quick-fixes `Option Enter`
 
 Run `Control Option R`
 
+### Shortcuts for the IntelliJ Java Debugger
+Step over `F8`
+Step into `F7`
+Step out `Shift F8`
+
+
