@@ -18,7 +18,8 @@ Show intention actions and quick-fixes `Option Enter`
 
 *(In Java file)* Generate code `⌘ N`
 
-Run `Control Option R`
+Run `Control Option R`  
+Debug `Option Command R`  
 
 ### Shortcuts for the IntelliJ Java Debugger
 Step over `F8`  
