@@ -12,14 +12,13 @@ Useful tips for IntelliJ
 
 ### Shortcuts
 
-Describe method parameters `⌘ P`
-
-Show intention actions and quick-fixes `Option Enter`
-
-*(In Java file)* Generate code `⌘ N`
-
 Run `Control Option R`  
 Debug `Option Command R`  
+Describe method parameters `⌘ P`  
+Show intention actions and quick-fixes `Option Enter`  
+*(In Java file)* Generate code `⌘ N`  
+Surround with `Option Command T`  
+
 
 ### Shortcuts for the IntelliJ Java Debugger
 Step over `F8`  
