@@ -3,3 +3,6 @@
 * [java1 lab](https://github.com/seed-0317/training/tree/master/java/todo/java1)
 * [java2 lab](https://github.com/seed-0317/training/tree/master/java/todo/java2)
 * [bank application](https://github.com/seed-0317/training/wiki/todo-bank)
+
+## Week 2
+* [sql labs](https://github.com/seed-0317/training/tree/master/sql/todo)
