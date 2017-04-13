@@ -6,3 +6,4 @@
 
 ## Week 2
 * [sql labs](https://github.com/seed-0317/training/tree/master/sql/todo)
+* [project 1 - ers](https://github.com/seed-0317/training/tree/master/projects/1-ers)
