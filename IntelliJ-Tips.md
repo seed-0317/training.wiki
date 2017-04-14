@@ -13,7 +13,7 @@ Useful tips for IntelliJ
 ### Shortcuts
 Search `Command Shift A`  
 Recent files `Command e`  
-Open file `Command O`  
+Open class `Command O`  
 Run `Control Option R`  
 Debug `Option Command R`  
 Describe method parameters `⌘ P`  
