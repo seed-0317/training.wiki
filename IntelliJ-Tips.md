@@ -11,7 +11,8 @@ Useful tips for IntelliJ
 * Fn
 
 ### Shortcuts
-
+Search `Command Shift A`
+Recent files `Command e`
 Run `Control Option R`  
 Debug `Option Command R`  
 Describe method parameters `⌘ P`  
