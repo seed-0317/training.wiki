@@ -10,5 +10,3 @@
 
 ## Week 3
 * [javascript](https://github.com/seed-0317/training/tree/master/javascript/overview/homework)
-
-Copy the `homework` directory into your personal repo
